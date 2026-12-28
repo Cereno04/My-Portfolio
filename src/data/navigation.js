@@ -1,0 +1,15 @@
+export const navItems = [
+  {"id":"home","label":"Home","icon":"M3 11l9-8 9 8v10H3z"},
+  {"id":"about","label":"About","icon":"M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0"},
+  {"id":"stack","label":"Stack","icon":"M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"},
+  {"id":"education","label":"Education","icon":"M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"},
+  {"id":"experience","label":"Experience","icon":"M3 7h18v13H3zM8 7V4h8v3"},
+  {"id":"projects","label":"Projects","icon":"M3 4h8v8H3zM13 4h8v8h-8zM3 14h8v6H3zM13 14h8v6h-8z"},
+  {"id":"achievements","label":"Achievements","icon":"M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3"},
+  {"id":"services","label":"Services","icon":"M12 2l3 7 7 .8-5.200 4.800L18 22l-6-3.500L6 22l1.200-7.400L2 9.800 9 9z"},
+  {"id":"process","label":"Process","icon":"M4 12h4l3-8 4 16 3-8h2"},
+  {"id":"resume","label":"Resume","icon":"M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h8"},
+  {"id":"faq","label":"FAQ","icon":"M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM9.500 9a2.500 2.500 0 1 1 3.500 2.300c-.7.400-1 1-1 1.700M12 17h.01"},
+  {"id":"testimonials","label":"Testimonials","icon":"M4 4h16v12H8l-4 4z"},
+  {"id":"contact","label":"Contact","icon":"M4 4h16v16H4zM4 8l8 6 8-6"},
+];

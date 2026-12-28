@@ -1,0 +1,11 @@
+.scrim{display:none}
+@media(max-width:900px){
+  .case{grid-template-columns:1fr}
+  .side{transform:translateX(-100%)}
+  .side.open{transform:none;box-shadow:10px 0 40px rgba(0,0,0,.25)}
+  .main{margin-left:0}
+  .burger{display:grid}
+  .scrim.on{display:block;position:fixed;inset:0;background:rgba(11,16,32,.5);z-index:45}
+  .about{grid-template-columns:1fr}.avatar{max-width:220px}
+  .hero{padding:26px 22px}.chip.hide{display:none}
+}

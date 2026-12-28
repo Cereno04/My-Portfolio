@@ -1,0 +1,17 @@
+:root{
+  --cream:#f5f3df; --cream2:#ecead2; --paper:#fbfaec;
+  --navy:#1d2b4f; --ink:#0b1020; --ink2:#141b30;
+  --orange:#e85d33; --yellow:#f2b705; --green:#2fbf71;
+  --muted:#6b7490; --line:#c9cfdf;
+  --display:'Archivo',system-ui,sans-serif; --mono:'Space Mono',ui-monospace,monospace;
+  --side:260px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--display);background:var(--cream);color:var(--ink);min-height:100vh;
+  background-image:linear-gradient(rgba(29,43,79,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(29,43,79,.05) 1px,transparent 1px);
+  background-size:40px 40px;}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.mono{font-family:var(--mono)}
+.tri{height:4px;background:linear-gradient(90deg,var(--orange) 0 33.3%,var(--yellow) 33.3% 66.6%,var(--navy) 66.6%)}
