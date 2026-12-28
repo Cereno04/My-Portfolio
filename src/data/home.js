@@ -1,5 +1,5 @@
 export const stats = [
-  { value: 'React', label: 'FRONTEND' },
+  { value: 'React JS', label: 'FRONTEND' },
   { value: 'Laravel', label: 'BACKEND' },
   { value: 'WordPress', label: 'BRICKS BUILDER' },
   { value: '🏆 Best', label: 'CAPSTONE OF THE YEAR' },

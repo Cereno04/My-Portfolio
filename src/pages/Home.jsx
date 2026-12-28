@@ -11,7 +11,7 @@ export default function Home() {
       <div className="hero">
         <span className="mono">SYS://PORTFOLIO · ONLINE</span>
         <h1>HI, I'M<br />MARLON<b>.</b></h1>
-        <div className="sub">Full-stack developer · UI/UX enthusiast</div>
+        <div className="sub">Full-stack developer</div>
         <div className="btns">
           <a className="btn p" href="#projects">View my projects →</a>
           <a className="btn g" href="#contact">Get in touch</a>
